@@ -43,4 +43,4 @@ bifriends/
 
 - 상세 API 스펙 (레포 내): [`doc/api-spec.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/main/doc/api-spec.md)
 - 배포: [`deploy/DEPLOY.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/main/deploy/DEPLOY.md)
-- Hikari 부하 테스트: [[Chat-Hikari-풀-테스트]] · [`doc/chat/hikari_pool_test.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/main/doc/chat/hikari_pool_test.md)
+- Hikari 부하 테스트: [[Chat-Hikari-풀-테스트]] · [`doc/chat/hikari_pool_test.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/test/chat/doc/chat/hikari_pool_test.md)

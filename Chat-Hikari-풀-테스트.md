@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **관련 이슈** | [#5](https://github.com/quad-S-BIFriends/bifriends-be/issues/5), [#7](https://github.com/quad-S-BIFriends/bifriends-be/issues/7) |
-| **레포 상세 문서** | [`doc/chat/hikari_pool_test.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/main/doc/chat/hikari_pool_test.md) |
+| **레포 상세 문서** | [`doc/chat/hikari_pool_test.md`](https://github.com/quad-S-BIFriends/bifriends-be/blob/test/chat/doc/chat/hikari_pool_test.md) *(main 머지 전)* |
 | **테스트 코드** | `ChatHikariPoolComparisonTest.kt` |
 
 [[트러블슈팅-및-이슈]] · [[기술적-의사결정]]
