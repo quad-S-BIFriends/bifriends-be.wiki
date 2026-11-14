@@ -90,3 +90,16 @@ PostgreSQL 기반 핵심 기능(채팅, 학습, 리포트)은 Firestore와 무�
 | 트랜잭션 경계 | PostgreSQL ↔ Firestore 간 원자성 보장 불가 |
 | 비용 | Firestore 읽기/쓰기 과금 (소규모에서는 무시 가능) |
 | 친구랑 세션 집계 | SQL로 불가 — 필요 시 PostgreSQL에 요약 컬럼 추가 고려 |
+
+---
+
+## 도입 시점과 이 문서의 성격 (사후 정리)
+
+| 사실 | 근거 |
+|---|---|
+| Firebase Admin SDK는 **2026-04-27**에 의존성으로 추가됐다 | 로그인(ID Token 검증) 용도. 커밋 `243976f` |
+| Firestore·Firebase Storage 코드는 **2026-06-02** 감정(친구랑) 시나리오 API와 함께 처음 들어왔다 | 커밋 `16a9fe0` |
+| 다음 날 named DB 연동 안정화, 6월 26일 운영 `(default)` DB 연결 수정이 이어졌다 | 커밋 `b2301a5`, `d81b459`, [[Firestore-DB-ID-장애]] |
+| 선택 당시 Firestore와 다른 NoSQL(MongoDB 등)을 비교한 기록은 찾지 못했다 | 커밋 메시지, README, `doc/` 확인 |
+
+위 "데이터 성격" 설명(비정형 JSON, JOIN 불필요, 회원별 독립)은 이 기능의 데이터에 실제로 들어맞는 근거이지만 선택 당시의 이유를 기록한 것은 아니다. 또한 PostgreSQL의 `TEXT`/`JSONB`로도 저장할 수 있었다. 실제로 `weekly_report.sections_json`은 그렇게 저장한다. 즉 Firestore가 유일한 선택지는 아니었다. 이미 Firebase 프로젝트를 로그인과 이미지 저장에 쓰고 있었다는 점이 선택에 영향을 줬을 가능성은 있으나 기록으로 확인되지는 않는다.
